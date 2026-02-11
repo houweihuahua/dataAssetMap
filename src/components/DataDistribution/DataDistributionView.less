@@ -1,0 +1,101 @@
+// 数据分布视图样式
+
+.data-distribution-view {
+  // Ant Design 覆盖样式
+  .ant-btn-primary {
+    background-color: #B8123E;
+    border-color: #B8123E;
+    
+    &:hover,
+    &:focus {
+      background-color: #9a0f33;
+      border-color: #9a0f33;
+    }
+  }
+
+  .ant-checkbox-checked .ant-checkbox-inner {
+    background-color: #B8123E;
+    border-color: #B8123E;
+  }
+
+  .ant-table-thead > tr > th {
+    background-color: #fafafa;
+    font-weight: 600;
+  }
+
+  .ant-modal-header {
+    border-bottom: 2px solid #B8123E;
+  }
+
+  // ReactFlow 自定义样式
+  .react-flow__node {
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 13px;
+    border: 2px solid #B8123E;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    
+    &.selected {
+      border-color: #9a0f33;
+      box-shadow: 0 4px 12px rgba(184, 18, 62, 0.3);
+    }
+  }
+
+  .react-flow__node-input {
+    background-color: #e6f7ff;
+    border-color: #1890ff;
+  }
+
+  .react-flow__node-output {
+    background-color: #f6ffed;
+    border-color: #52c41a;
+  }
+
+  .react-flow__edge-path {
+    stroke: #B8123E;
+    stroke-width: 2;
+  }
+
+  .react-flow__edge.animated path {
+    stroke-dasharray: 5;
+    animation: dashdraw 0.5s linear infinite;
+  }
+
+  @keyframes dashdraw {
+    from {
+      stroke-dashoffset: 10;
+    }
+  }
+
+  .react-flow__edge-text {
+    font-size: 12px;
+    fill: #666;
+  }
+
+  .react-flow__controls {
+    button {
+      background-color: #fff;
+      border: 1px solid #d9d9d9;
+      
+      &:hover {
+        background-color: #fafafa;
+      }
+    }
+  }
+
+  .react-flow__minimap {
+    background-color: #fafafa;
+    border: 1px solid #d9d9d9;
+  }
+}
+
+// 响应式
+@media (max-width: 768px) {
+  .data-distribution-view {
+    .ant-modal {
+      max-width: 100%;
+      margin: 0;
+    }
+  }
+}
